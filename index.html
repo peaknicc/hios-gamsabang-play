@@ -16,7 +16,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="히오스감사방">
   <title>히오스감사방</title>
-  <link rel="stylesheet" href="main.css?v=5897c08b">
+  <link rel="stylesheet" href="main.css?v=0a476885">
 </head>
 <body>
   <div id="app">
@@ -143,6 +143,7 @@
         <div id="ending-sum" hidden></div>
       </div>
       <button id="btn-card" data-ico="♥">카드로 공유</button>
+      <button id="btn-again" hidden>새로 시작</button>
       <button id="btn-title">처음으로</button>
     </section>
 
@@ -223,6 +224,15 @@
       </div>
     </div>
 
+    <div id="again" class="layer" hidden>
+      <div class="panel win">
+        <h2>이 기록을 지우고 새로 시작할까요?</h2>
+        <small>이 칸의 진행만 지워져요. 업적·엔딩 카드·도감·사진첩·음악은 그대로 남아요</small>
+        <button id="again-ok" data-ico="▶">새로 시작</button>
+        <button id="again-close" data-ico="✕">그만두기</button>
+      </div>
+    </div>
+
     <div id="devcode" class="layer" hidden>
       <form class="panel win" id="devcode-form" autocomplete="off">
         <h2>시험 메뉴</h2>
@@ -300,6 +310,6 @@
     <!-- 세상이 바뀔 때 덮는 막 (src/ui/warp.js) -->
     <div id="warp" hidden><i class="swirl"></i><i class="lines"></i><i class="glow"></i></div>
   </div>
-  <script type="module" src="main.js?v=50769593"></script>
+  <script type="module" src="main.js?v=a5eadeb7"></script>
 </body>
 </html>
