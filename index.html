@@ -16,7 +16,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="히오스감사방">
   <title>히오스감사방</title>
-  <link rel="stylesheet" href="main.css?v=0bfd2bba">
+  <link rel="stylesheet" href="main.css?v=f6e7fad0">
 </head>
 <body>
   <div id="app">
@@ -29,9 +29,8 @@
         <button id="btn-continue">이어하기</button>
         <button id="btn-new">새로 시작</button>
         <button id="btn-load">불러오기</button>
-        <button id="btn-vs">뱀서 시험판</button>
+        <button id="btn-mini">미니게임</button>
         <button id="btn-records">기록</button>
-        <button id="btn-quiz">누가 한 말이게?</button>
         <button id="btn-test" hidden>시험 모드</button>
         <button id="btn-check" hidden>확인할 것</button>
         <button id="btn-settings">환경설정</button>
@@ -214,6 +213,25 @@
       </div>
     </div>
 
+    <div id="minigames" class="layer" hidden>
+      <div class="panel win">
+        <h2>미니게임</h2>
+        <button id="btn-vs" data-ico="★">오늘의 도전</button>
+        <button id="btn-quiz" data-ico="?">누가 한 말이게?</button>
+        <button id="minigames-close" data-ico="✕">닫기</button>
+      </div>
+    </div>
+
+    <div id="devcode" class="layer" hidden>
+      <form class="panel win" id="devcode-form" autocomplete="off">
+        <h2>시험 메뉴</h2>
+        <small>코드를 넣어 주세요</small>
+        <input id="devcode-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" aria-label="시험 메뉴 코드">
+        <button id="devcode-ok" type="submit" data-ico="✓">확인</button>
+        <button id="devcode-close" type="button" data-ico="✕">닫기</button>
+      </form>
+    </div>
+
     <div id="backup" class="layer" hidden>
       <div class="panel win">
         <h2>저장 옮기기</h2>
@@ -281,6 +299,6 @@
     <!-- 세상이 바뀔 때 덮는 막 (src/ui/warp.js) -->
     <div id="warp" hidden><i class="swirl"></i><i class="lines"></i><i class="glow"></i></div>
   </div>
-  <script type="module" src="main.js?v=32da7c1a"></script>
+  <script type="module" src="main.js?v=e6af237b"></script>
 </body>
 </html>
